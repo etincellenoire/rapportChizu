@@ -1,0 +1,88 @@
+{
+ "site": {
+  "surtitre": "Dossier du Sombre Éclair · Archives",
+  "intro": "Les ténèbres libèrent la foudre. Retrouve ici mes entraînements, patrouilles, katanas et ma vie au sein de la sphère.",
+  "pied": "ϟ Les ténèbres libèrent la foudre · Site RP non officiel"
+ },
+ "sphere_intro": "Ma place dans la sphère : événements, réunions et moments marquants.",
+ "identite": {
+  "nom": "Ton pseudo",
+  "rang": "Rang D",
+  "pouvoir": "Sombre Éclair",
+  "portrait": "photos/portrait.jpg",
+  "presentation": "Écris ici ta présentation : qui est ton personnage, d’où il vient, ce qui le motive.",
+  "objectifs": "Écris ici tes objectifs : les rangs que tu vises, ce que tu veux maîtriser.",
+  "infos": [
+   [
+    "Pouvoir",
+    "Sombre Éclair"
+   ],
+   [
+    "Rang",
+    "D"
+   ],
+   [
+    "Objectif",
+    "Maîtrise"
+   ]
+  ]
+ },
+ "data": {
+  "entrainements": [
+   {
+    "debut": "2026-11-09",
+    "fin": "2026-11-15",
+    "titre": "Entraînement 1",
+    "texte": "Décris ici ce que tu as travaillé.",
+    "photos": [
+     {
+      "src": "photos/entrainement1.jpg",
+      "legende": "Preuve de l’entraînement"
+     }
+    ]
+   }
+  ],
+  "patrouilles": [
+   {
+    "debut": "2026-11-09",
+    "fin": "2026-11-15",
+    "titre": "Patrouille",
+    "texte": "Raconte ta sortie : lieu, rencontres, observations.",
+    "photos": [
+     {
+      "src": "photos/patrouille1.jpg",
+      "legende": "Preuve de patrouille"
+     }
+    ]
+   }
+  ],
+  "katanas": [
+   {
+    "debut": "2026-11-09",
+    "fin": "2026-11-15",
+    "titre": "Katana de la Roche",
+    "texte": "Pourfendeur de la Roche · grade Puissant.",
+    "photos": [
+     {
+      "src": "photos/katana1.jpg",
+      "legende": "Preuve de récupération"
+     }
+    ]
+   }
+  ],
+  "sphere": [
+   {
+    "debut": "2026-11-09",
+    "fin": "2026-11-15",
+    "titre": "Réunion de la sphère",
+    "texte": "Résume ici l’événement.",
+    "photos": [
+     {
+      "src": "photos/sphere1.jpg",
+      "legende": "Capture de l’événement"
+     }
+    ]
+   }
+  ]
+ }
+}
