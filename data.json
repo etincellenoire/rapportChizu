@@ -126,12 +126,23 @@
    {
     "debut": "2026-11-23",
     "fin": "2026-11-29",
+    "titre": "Veilleur",
+    "texte": "J'ai pu également rejoindre la sphère veilleur. Cependant je n'ai pas encore réalisé d'activité dans celle ci ",
+    "photos": []
+   },
+   {
+    "debut": "2026-11-23",
+    "fin": "2026-11-29",
     "titre": "Formatrice",
     "texte": "J'ai pu rejoindre la sphère formatrice en tant que formateur en test. ",
     "photos": [
      {
       "src": "photos/p1795885423358-18.jpg",
       "legende": "J'ai pu former mon premier jeune démon"
+     },
+     {
+      "src": "photos/p1795885620870-1.jpg",
+      "legende": "Ainsi qu'un deuxieme "
      }
     ]
    }
