@@ -1,17 +1,17 @@
 {
  "site": {
-  "surtitre": "Dossier du Sombre Éclair · Archives",
-  "intro": "Les ténèbres libèrent la foudre. Retrouve ici mes entraînements, patrouilles, katanas et ma vie au sein de la sphère.",
-  "pied": "ϟ Les ténèbres libèrent la foudre · Site RP non officiel"
+  "surtitre": "",
+  "intro": "Les ténèbres libèrent la foudre. Retrouve ici mes entraînements, patrouilles, katanas ",
+  "pied": " Les ténèbres libèrent la foudre · "
  },
  "sphere_intro": "Ma place dans la sphère : événements, réunions et moments marquants.",
  "identite": {
-  "nom": "Ton pseudo",
+  "nom": "Chizu",
   "rang": "Rang D",
   "pouvoir": "Sombre Éclair",
-  "portrait": "photos/portrait.jpg",
-  "presentation": "Écris ici ta présentation : qui est ton personnage, d’où il vient, ce qui le motive.",
-  "objectifs": "Écris ici tes objectifs : les rangs que tu vises, ce que tu veux maîtriser.",
+  "portrait": "photos/portrait-1795885423358.jpg",
+  "presentation": "Je me nomme Chizu un démon du sombre éclair, je suis actuellement formateur en test",
+  "objectifs": "Je souhaite mettre la lumière sur notre magnifique pouvoir sanguinaire ",
   "infos": [
    [
     "Pouvoir",
@@ -20,24 +20,32 @@
    [
     "Rang",
     "D"
-   ],
-   [
-    "Objectif",
-    "Maîtrise"
    ]
   ]
  },
  "data": {
   "entrainements": [
    {
-    "debut": "2026-11-09",
-    "fin": "2026-11-15",
-    "titre": "Entraînement 1",
-    "texte": "Décris ici ce que tu as travaillé.",
+    "debut": "2026-11-16",
+    "fin": "2026-11-22",
+    "titre": "Entrainement participé",
+    "texte": "",
     "photos": [
      {
-      "src": "photos/entrainement1.jpg",
-      "legende": "Preuve de l’entraînement"
+      "src": "photos/p1795885423358-1.jpg",
+      "legende": "Entrainement du puisant Koryou"
+     },
+     {
+      "src": "photos/p1795885423358-2.jpg",
+      "legende": "Entrainement de la forme habile avec l'excellence numéro 4."
+     },
+     {
+      "src": "photos/p1795885423358-3.jpg",
+      "legende": "Entrainement au 2v2"
+     },
+     {
+      "src": "photos/p1795885423358-4.jpg",
+      "legende": "Entrainement oratoire de l'excellence numéro 2 "
      }
     ]
    }
@@ -47,11 +55,15 @@
     "debut": "2026-11-09",
     "fin": "2026-11-15",
     "titre": "Patrouille",
-    "texte": "Raconte ta sortie : lieu, rencontres, observations.",
+    "texte": "J'ai pu réaliser une patrouille et organiser une patrouille.",
     "photos": [
      {
-      "src": "photos/patrouille1.jpg",
-      "legende": "Preuve de patrouille"
+      "src": "photos/p1795885423358-5.jpg",
+      "legende": ""
+     },
+     {
+      "src": "photos/p1795885423358-6.jpg",
+      "legende": ""
      }
     ]
    }
@@ -60,26 +72,66 @@
    {
     "debut": "2026-11-09",
     "fin": "2026-11-15",
-    "titre": "Katana de la Roche",
-    "texte": "Pourfendeur de la Roche · grade Puissant.",
+    "titre": "Katana de pourfendeur",
+    "texte": "Pourfendeur de plusieurs souffle et de grade faible et fort ! ",
     "photos": [
      {
-      "src": "photos/katana1.jpg",
-      "legende": "Preuve de récupération"
+      "src": "photos/p1795885423358-7.jpg",
+      "legende": "Katana fort "
+     },
+     {
+      "src": "photos/p1795885423358-8.jpg",
+      "legende": "Katana de fort"
+     },
+     {
+      "src": "photos/p1795885423358-9.jpg",
+      "legende": "Katana de puissant"
+     },
+     {
+      "src": "photos/p1795885423358-10.jpg",
+      "legende": "Katana de puissant"
+     },
+     {
+      "src": "photos/p1795885423358-11.jpg",
+      "legende": "Katana de puissant de la foudre en 2v1 avec Shinigami"
+     },
+     {
+      "src": "photos/p1795885423358-12.jpg",
+      "legende": "Katana de puissant de l'eau en 2v1 avec Shinigami"
+     },
+     {
+      "src": "photos/p1795885423358-13.jpg",
+      "legende": "Katana de puissant de l'eau en 2v1 avec Shinigami"
+     },
+     {
+      "src": "photos/p1795885423358-14.jpg",
+      "legende": "Katana fort de la foudre"
+     },
+     {
+      "src": "photos/p1795885423358-15.jpg",
+      "legende": "Katana fort de la foudre"
+     },
+     {
+      "src": "photos/p1795885423358-16.jpg",
+      "legende": "Katana fort du son "
+     },
+     {
+      "src": "photos/p1795885423358-17.jpg",
+      "legende": "Katana fort de la flamme"
      }
     ]
    }
   ],
   "sphere": [
    {
-    "debut": "2026-11-09",
-    "fin": "2026-11-15",
-    "titre": "Réunion de la sphère",
-    "texte": "Résume ici l’événement.",
+    "debut": "2026-11-23",
+    "fin": "2026-11-29",
+    "titre": "Formatrice",
+    "texte": "J'ai pu rejoindre la sphère formatrice en tant que formateur en test. ",
     "photos": [
      {
-      "src": "photos/sphere1.jpg",
-      "legende": "Capture de l’événement"
+      "src": "photos/p1795885423358-18.jpg",
+      "legende": "J'ai pu former mon premier jeune démon"
      }
     ]
    }
