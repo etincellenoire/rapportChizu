@@ -47,8 +47,13 @@
     "debut": "2026-11-09",
     "fin": "2026-11-15",
     "titre": "Patrouille",
-    "texte": "Malheureusement je n'ai n'y participé n'y organisé de patrouille",
-    "photos": []
+    "texte": "J'ai participé à une patrouille",
+    "photos": [
+     {
+      "src": "photos/p1796317885042-1.jpg",
+      "legende": ""
+     }
+    ]
    }
   ],
   "katanas": [
