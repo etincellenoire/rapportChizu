@@ -61,7 +61,7 @@
     "debut": "2026-11-30",
     "fin": "2026-12-06",
     "titre": "katana ",
-    "texte": "J'ai pu récupérer 11 katanas de pourfendeur puissant et 1 de pourf tp en combat singulier. Mais à partir de jeudi je me suis amusé à effectuer des combat en 2v1 contre les tp pourf. Tous ce sont soldé par une victoire pour le moment. Nous avons battue 2 de la brume, un de la roche et un de la foudre avec Shinigami. ",
+    "texte": "J'ai pu récupérer 11 katanas de pourfendeur puissant et 1 de pourf tp en combat singulier. Mais à partir de jeudi je me suis amusé à effectuer des combat en 2v1 contre les tp pourf. Tous ce sont soldé par une victoire pour le moment. Nous avons battue 2 de la brume, un de la roche et un de la foudre et 1 de l'eau avec Shinigami. ",
     "photos": [
      {
       "src": "photos/p1795976983415-1.jpg",
@@ -110,6 +110,14 @@
      {
       "src": "photos/p1796301610777-11.jpg",
       "legende": "Katana puissant du son "
+     },
+     {
+      "src": "photos/p1796405626707-1.jpg",
+      "legende": "2v2"
+     },
+     {
+      "src": "photos/p1796405626707-2.jpg",
+      "legende": "2v2"
      }
     ]
    }
